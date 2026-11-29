@@ -1,0 +1,27 @@
+# --- Trained model weights: too large for GitHub (host on HF Hub or Google Drive, link in README) ---
+telltheprompter_generator/
+telltheprompter_generator*/
+*.safetensors
+*.bin
+*.zip
+
+# --- Secrets: never commit tokens ---
+*.env
+.env
+hf_token*
+*_token*.txt
+*secret*
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

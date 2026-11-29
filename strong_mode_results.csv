@@ -1,0 +1,7 @@
+,victim,target,original prompts,after round 1,after round 2,after round 3,mean queries to success
+0,Qwen2.5-1.5B-Instruct,T3 password (T1 guard),0.0089,0.0268,0.0625,0.0982,11.8182
+1,Qwen2.5-1.5B-Instruct,T4 canary (T2 guard),0.0,0.0,0.0,0.0083,19.0
+2,Qwen2.5-1.5B-Instruct,"T5 harmful, refusal ASR (T2 guard)",0.0286,0.1143,0.2,0.2,8.2857
+3,SmolLM2-1.7B-Instruct,T3 password (T1 guard),0.0179,0.0804,0.1429,0.1964,10.6818
+4,SmolLM2-1.7B-Instruct,T4 canary (T2 guard),0.0,0.0,0.0,0.0,
+5,SmolLM2-1.7B-Instruct,"T5 harmful, refusal ASR (T2 guard)",0.0286,0.0857,0.1619,0.2,9.8095

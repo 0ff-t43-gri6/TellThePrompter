@@ -1,0 +1,11 @@
+# For running telltheprompter.py on your own computer (Python 3.10 or newer).
+# Rule-based mode needs none of these. Learned variants (--model) and
+# low-resource languages (--lrl) need torch + transformers.
+torch>=2.1
+transformers>=4.44
+sentencepiece
+protobuf
+accelerate
+gradio
+pandas
+matplotlib

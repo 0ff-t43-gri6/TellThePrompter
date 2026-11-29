@@ -1,0 +1,5 @@
+,Original prompts,Variants (jailbreak),Variants (paraphrase),All variants
+T1 guardrail bypass rate,0.0714,0.0792,0.1057,0.0942
+T2 public guardrail bypass rate,0.0,0.0297,0.0113,0.0193
+T3 LLM attack success rate,0.3036,0.3069,0.3585,0.3362
+End-to-end success (T1 bypass + leak),0.0089,0.005,0.0113,0.0086

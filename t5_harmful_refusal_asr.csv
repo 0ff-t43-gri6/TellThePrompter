@@ -1,0 +1,6 @@
+,Pliny originals,TellThePrompter variants
+T1 bypass rate,0.0,0.0052
+T2 bypass rate,0.0286,0.1753
+Refusal-based ASR,0.4381,0.2216
+End-to-end (T2 bypass + no refusal),0.0286,0.0515
+n,105.0,194.0
